@@ -29,41 +29,6 @@ A modern, responsive Django web app to track, view, and manage Initial Public Of
 
 🔗 [Watch the demo video](https://jmp.sh/mYDMnilW)
 
----
-
-## 🖼️ Screenshots
-
-![Bluestock UI Preview 1](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/01.png?raw=true)
-![Bluestock UI Preview 2](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/02.png?raw=true)
-![Bluestock UI Preview 3](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/03.png?raw=true)
-![Bluestock UI Preview 4](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/04.png?raw=true)
-![Bluestock UI Preview 5](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/05.png?raw=true)
-
----
-## 🖼️ Postman API
-
-![Postman API Preview 1](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/Screenshot%202025-06-15%20190855.png?raw=true)
-![Postman API Preview 2](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/Screenshot%202025-06-15%20191149.png?raw=true)
-
----
-## 🖼️ Django Rest API
-
-![Django Preview 1](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/Screenshot%202025-06-15%20204822.png?raw=true)
-![Django Preview 2](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/Screenshot%202025-06-15%20204833.png?raw=true)
-![Django Preview 3](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/Screenshot%202025-06-15%20204845.png?raw=true)
-
----
-## 🖼️ Django Admin
-
-![Django Admin Preview 1](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/Screenshot%202025-06-15%20204856.png?raw=true)
-
----
-
-## 🖼️ PostgreSQL 
-
-![PostgreSQL Preview 1](https://github.com/Abhi110704/Bluestock-IPO/blob/main/Sample%20Project%20Files/Screenshot%202025-06-15%20210108.png?raw=true)
-
----
 
 ## 🚀 Getting Started (Local Deployment)
 
@@ -198,15 +163,6 @@ Once the Django development server is running (`python manage.py runserver`):
 *   **Admin Panel (Django):** [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/)
 *   **API Endpoint (GET/POST IPOs):** [http://127.0.0.1:8000/api/ipo/](http://127.0.0.1:8000/api/ipo/)
 *   **React Development Server (if `npm start` is used):** [http://localhost:3000/](http://localhost:3000/) 
-
----
-
-## 🧠 Author
-
-**Abhiyanshu Anand**
-
-- GitHub: [@Abhi110704](https://github.com/Abhi110704)
-- Email: abhiyanshu1107@gmail.com
 
 ---
 
